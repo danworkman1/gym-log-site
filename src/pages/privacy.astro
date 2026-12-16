@@ -5,7 +5,7 @@ import Layout from '../layouts/Layout.astro';
 <Layout title="Privacy Policy">
 	<header class="page-header">
 		<h1>Privacy Policy</h1>
-		<p class="last-updated">Last Updated: {new Date().toLocaleDateString()}</p>
+		<p class="last-updated">Last Updated: 16 December 2026</p>
 	</header>
 
 	<div class="content-wrapper">
@@ -22,6 +22,11 @@ import Layout from '../layouts/Layout.astro';
 				<h3>Personal Identifiers</h3>
 				<p>If you choose to create an account, we may collect your email address for authentication purposes via our backend provider (Supabase). This is used solely for app functionality and account management.</p>
 			</div>
+			<div class="info-box">
+				<h3>Crash and Diagnostic Data</h3>
+				<p>When the app crashes, freezes or hits an error it doesn't handle, it sends a report to Sentry, our crash-reporting service. A report includes the error and its stack trace, device and app details (such as device model, OS version, app version and memory) and a short trail of what the app did just before. The app also tells Sentry whether each session ended in a crash. Before anything leaves your phone, request addresses in that trail lose their query string, the part that would carry your account ID, and log entries keep their text but not the data logged with them.</p>
+				<p>Reports carry a random ID that Sentry creates for your install, not your account, name or email, and we've set Sentry not to store IP addresses. Sentry stores this data in the EU (Germany) and keeps crash reports for 30 days. See <a href="https://sentry.io/privacy/" class="link">Sentry's privacy policy</a>.</p>
+			</div>
 		</section>
 
 		<section class="policy-section">
@@ -31,13 +36,14 @@ import Layout from '../layouts/Layout.astro';
 			<ul class="policy-list">
 				<li>Provide and maintain the app's functionality.</li>
 				<li>Allow you to track your progress over time.</li>
+				<li>Find and fix crashes and bugs.</li>
 			</ul>
 		</section>
 
 		<section class="policy-section">
 			<h2>Data Sharing</h2>
 			<div class="divider"></div>
-			<p>We do not sell, trade, or otherwise transfer your personal data to outside parties.</p>
+			<p>We do not sell or trade your data, and we don't use it for tracking or advertising. The crash reports described above go to Sentry and are used only to find and fix bugs.</p>
 		</section>
 
 		<section class="policy-section">
